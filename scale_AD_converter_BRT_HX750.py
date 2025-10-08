@@ -111,7 +111,6 @@ def main():
   time.sleep(1)
   while True:
     print(f'Weight is {read_weight_data()/100:.3f} gr')
-    time.sleep(1)
 
   ser.close()
 
