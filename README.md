@@ -7,4 +7,4 @@ on a 20kg - 1-1.5gr
 
 Some tricks are required to make it more stable, if this is possible.
 
-manufacturer site: www.brightwinelectronic.com
+manufacturer site: www.brightwinelectronics.com
